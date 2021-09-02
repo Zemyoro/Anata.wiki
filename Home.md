@@ -1,2 +1,2 @@
 # Table of Contents
-* Preparation
+* [Preparation](https://github.com/Zemyoro/Anata/wiki/Preparation)
