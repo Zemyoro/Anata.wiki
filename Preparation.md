@@ -35,7 +35,7 @@
 * Replace "883027690683240488" on the 10th line with your bot's Application ID, saved from earlier.
 * Replace "876706169576652801" on the 11th line with your server ID (For testing)
 * Go to the "fetchslashglobal.js" file (This is for global commands, can take up to 2 hours to appear in servers)
-* Replace "883027690683240488" on the 10th line with your bot's Application, saved from earlier.
+* Replace "883027690683240488" on the 10th line with your bot's Application ID, saved from earlier.
 
 ## Steps: (Preparing the bot, do this in the "Anata" folder)
 * Run: `node fetchslash.js` (If you want to deploy globally, run `node fetchslashglobal.js`)
