@@ -38,7 +38,7 @@
 * Replace "883027690683240488" on the 10th line with your bot's Application ID, saved from earlier.
 
 ## Steps: (Preparing the bot, do this in the "Anata" folder)
-* Run: `node fetchslash.js` (If you want to deploy globally, run `node fetchslashglobal.js`)
+* Run: `node deploy.js` (If you want to deploy globally, run `node deployglobal.js`)
 * Run: `npm install -g yarn`
 * Run: `yarn install`
 * Run: `yarn start` or `node shard.js`
