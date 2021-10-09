@@ -31,10 +31,10 @@
 * Replace "AaaOoOOOoaAooOOOOAOaooaoOOAOOAOoo.AOOAOAOOAOao.OAOAOAOOA" with your token, saved from earlier.
 * Replace "YOURSPOTIFYID" with your Client ID, saved from earlier.
 * Replace "YOURSPOTIFYSECRET" with your Client Secret, saved from earlier.
-* Go to the "fetchslash.js" file (This is for testing, instantly appears in your testing server)
+* Go to the "deploy.js" file (This is for testing, instantly appears in your testing server)
 * Replace "883027690683240488" on the 10th line with your bot's Application ID, saved from earlier.
 * Replace "876706169576652801" on the 11th line with your server ID (For testing)
-* Go to the "fetchslashglobal.js" file (This is for global commands, can take up to 2 hours to appear in servers)
+* Go to the "deployglobal.js" file (This is for global commands, can take up to 2 hours to appear in servers)
 * Replace "883027690683240488" on the 10th line with your bot's Application ID, saved from earlier.
 
 ## Steps: (Preparing the bot, do this in the "Anata" folder)
